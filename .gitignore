@@ -1,0 +1,28 @@
+# Text data: raw CSV, cleaned copy and any split that contains text
+Combined Data.csv
+data/**/*.csv
+
+# Keep the split ID files (row_id only, no text)
+!data/splits/train_ids.csv
+!data/splits/val_ids.csv
+!data/splits/test_ids.csv
+
+# Trained models and checkpoints
+models/
+checkpoint-*/
+*.joblib
+*.keras
+*.h5
+*.safetensors
+*.pt
+*.pth
+*.ckpt
+
+# GloVe files, GloVe matrix and trained Word2Vec
+embeddings/
+glove*.zip
+glove*.txt
+
+CLAUDE.md
+PLAN.md
+.claude/
