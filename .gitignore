@@ -26,3 +26,7 @@ glove*.txt
 CLAUDE.md
 PLAN.md
 .claude/
+
+# Report and video are not published yet
+report/
+video/
